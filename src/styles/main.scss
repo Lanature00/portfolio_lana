@@ -2,50 +2,36 @@
 @use 'abstracts/tokens';
 @use 'base/reset';
 @use 'base/base';
-@use 'v2/tokens' as v2-tokens;
+@use 'components/ui';
 
-body:not(.v2) {
-  @include meta.load-css('v2/chrome');
-  @include meta.load-css('components/button');
-  @include meta.load-css('components/eyebrow');
-  @include meta.load-css('components/tag');
-  @include meta.load-css('components/soon');
-  @include meta.load-css('components/link');
-  @include meta.load-css('components/chip');
-  @include meta.load-css('components/next');
-  @include meta.load-css('components/gallery');
-  @include meta.load-css('components/arrows');
-  @include meta.load-css('components/section-title');
-  @include meta.load-css('components/sr-only');
+.p-accueil {
   @include meta.load-css('pages/accueil');
+}
+
+.p-projets {
   @include meta.load-css('pages/projets');
+}
+
+.p-a-propos {
   @include meta.load-css('pages/a-propos');
+}
+
+.p-contact {
   @include meta.load-css('pages/contact');
+}
+
+.p-projet {
   @include meta.load-css('pages/projet');
-  @include meta.load-css('pages/au-bonheur');
-  @include meta.load-css('pages/ampoules');
-  @include meta.load-css('pages/ligne');
+}
+
+.p-appareil {
   @include meta.load-css('pages/appareil');
+}
+
+.p-livret {
   @include meta.load-css('pages/livret');
-  @include meta.load-css('pages/formes');
 }
 
-body.v2 {
-  @include meta.load-css('v2/ui');
-}
-
-body.v2.p-accueil {
-  @include meta.load-css('v2/accueil');
-}
-
-body.v2.p-projets {
-  @include meta.load-css('v2/projets');
-}
-
-body.v2.p-a-propos {
-  @include meta.load-css('v2/a-propos');
-}
-
-body.v2.p-contact {
-  @include meta.load-css('v2/contact');
+.p-ligne {
+  @include meta.load-css('pages/ligne');
 }

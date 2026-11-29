@@ -13,7 +13,7 @@ import { renderHeader } from './components/header'
 import { renderFooter, startClocks } from './components/footer'
 import { renderBackground } from './components/background'
 
-if (document.body.classList.contains('v2')) renderBackground()
+renderBackground()
 renderHeader()
 renderFooter()
 startClocks()

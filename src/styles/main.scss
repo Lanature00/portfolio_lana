@@ -1,28 +1,51 @@
+@use 'sass:meta';
 @use 'abstracts/tokens';
 @use 'base/reset';
 @use 'base/base';
-@use 'layout/header';
-@use 'layout/footer';
-@use 'components/nav';
-@use 'components/button';
-@use 'components/eyebrow';
-@use 'components/tag';
-@use 'components/soon';
-@use 'components/link';
-@use 'components/chip';
-@use 'components/next';
-@use 'components/gallery';
-@use 'components/arrows';
-@use 'components/section-title';
-@use 'components/sr-only';
-@use 'pages/accueil';
-@use 'pages/projets';
-@use 'pages/projet';
-@use 'pages/au-bonheur';
-@use 'pages/ampoules';
-@use 'pages/ligne';
-@use 'pages/appareil';
-@use 'pages/livret';
-@use 'pages/formes';
-@use 'pages/a-propos';
-@use 'pages/contact';
+@use 'v2/tokens' as v2-tokens;
+
+body:not(.v2) {
+  @include meta.load-css('v2/chrome');
+  @include meta.load-css('components/button');
+  @include meta.load-css('components/eyebrow');
+  @include meta.load-css('components/tag');
+  @include meta.load-css('components/soon');
+  @include meta.load-css('components/link');
+  @include meta.load-css('components/chip');
+  @include meta.load-css('components/next');
+  @include meta.load-css('components/gallery');
+  @include meta.load-css('components/arrows');
+  @include meta.load-css('components/section-title');
+  @include meta.load-css('components/sr-only');
+  @include meta.load-css('pages/accueil');
+  @include meta.load-css('pages/projets');
+  @include meta.load-css('pages/a-propos');
+  @include meta.load-css('pages/contact');
+  @include meta.load-css('pages/projet');
+  @include meta.load-css('pages/au-bonheur');
+  @include meta.load-css('pages/ampoules');
+  @include meta.load-css('pages/ligne');
+  @include meta.load-css('pages/appareil');
+  @include meta.load-css('pages/livret');
+  @include meta.load-css('pages/formes');
+}
+
+body.v2 {
+  @include meta.load-css('v2/ui');
+}
+
+body.v2.p-accueil {
+  @include meta.load-css('v2/accueil');
+}
+
+body.v2.p-projets {
+  @include meta.load-css('v2/projets');
+}
+
+body.v2.p-a-propos {
+  @include meta.load-css('v2/a-propos');
+}
+
+body.v2.p-contact {
+  @include meta.load-css('v2/contact');
+}

@@ -4,374 +4,270 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>À propos — Lana Gilbart</title>
+    <meta
+      name="description"
+      content="Le parcours, les outils et les expériences de Lana Gilbart."
+    />
     <script type="module" src="/src/main.ts"></script>
-    <script type="module" src="/src/pages/a-propos.ts"></script>
   </head>
-  <body>
+  <body class="v2 p-a-propos">
     <div class="page" id="top">
+      <div data-bg></div>
       <div data-header></div>
 
       <main>
-        <section class="about-hero" aria-labelledby="page-title">
-          <div class="about-hero__text">
-            <h1 id="page-title" class="about-hero__title">
-              <span class="about-hero__name">Lana,</span>
-              <span class="about-hero__sub">en quatre nuances.</span>
-            </h1>
-
-            <p class="about-hero__lead">
-              Passionnée par le design depuis le lycée, j'ai voulu aller
-              <em>au-delà de l'esthétique</em> : concevoir des expériences
-              digitales harmonieuses, intuitives et fonctionnelles.
+        <section class="wrap ahero" aria-labelledby="t">
+          <div class="ahero__t rv">
+            <h1 id="t" class="h1">Lana,<br /><em>en quatre nuances</em>.</h1>
+            <p class="lead">
+              Passionnée par le design depuis le lycée, j'ai voulu aller au-delà
+              de l'esthétique : concevoir des expériences digitales
+              harmonieuses, intuitives et fonctionnelles.
             </p>
-
-            <p class="about-hero__body">
-              Aujourd'hui en DNMADE numérique « Coder sa créativité » aux
-              Gobelins Paris, je développe ma capacité à imaginer et à créer des
-              interfaces soignées et accessibles.
+            <p class="body" style="max-width: 520px">
+              Aujourd'hui aux Gobelins Paris, j'apprends à imaginer et à créer
+              des interfaces soignées et accessibles, de la maquette au code.
             </p>
-
-            <div class="about-hero__chips">
-              <span class="eyebrow" id="fan-label">Feuilleter le nuancier</span>
-              <div class="chips" role="group" aria-labelledby="fan-label">
-                <button
-                  type="button"
-                  class="chip chip--graphisme"
-                  data-card="gra"
-                  aria-pressed="false"
-                >
-                  <span class="chip__ink" aria-hidden="true"></span
-                  ><span class="chip__dot" aria-hidden="true"></span>Graphisme
-                </button>
-                <button
-                  type="button"
-                  class="chip chip--ui"
-                  data-card="ui"
-                  aria-pressed="false"
-                >
-                  <span class="chip__ink" aria-hidden="true"></span
-                  ><span class="chip__dot" aria-hidden="true"></span>UI/UX
-                </button>
-                <button
-                  type="button"
-                  class="chip chip--me"
-                  data-card="me"
-                  aria-pressed="true"
-                >
-                  <span class="chip__ink" aria-hidden="true"></span
-                  ><span class="chip__dot" aria-hidden="true"></span>Lana
-                </button>
-                <button
-                  type="button"
-                  class="chip chip--code"
-                  data-card="dev"
-                  aria-pressed="false"
-                >
-                  <span class="chip__ink" aria-hidden="true"></span
-                  ><span class="chip__dot" aria-hidden="true"></span>Code
-                </button>
-                <button
-                  type="button"
-                  class="chip chip--data"
-                  data-card="data"
-                  aria-pressed="false"
-                >
-                  <span class="chip__ink" aria-hidden="true"></span
-                  ><span class="chip__dot" aria-hidden="true"></span>Data
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <div class="fan" data-fan>
             <div
-              class="fan__card"
-              data-fan-card="gra"
-              style="--rot: -26; --tile: var(--c-graphisme-tint)"
-              aria-hidden="true"
+              style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px"
             >
-              <div class="fan__tile">
-                <img src="/img/a-propos/graphisme.webp" alt="" />
-              </div>
-              <div class="fan__body">
-                <span class="eyebrow fan__meta"
-                  ><span>N° 01</span><span>#EFBFD0</span></span
-                >
-                <span class="fan__title">Graphisme &amp; illustration</span>
-                <span class="fan__tools"
-                  >Photoshop · Illustrator · InDesign · Procreate · Blender ·
-                  Canva</span
-                >
-              </div>
-            </div>
-            <div
-              class="fan__card"
-              data-fan-card="ui"
-              style="--rot: -13; --tile: var(--c-ui-tint)"
-              aria-hidden="true"
-            >
-              <div class="fan__tile">
-                <img src="/img/a-propos/ui.webp" alt="" />
-              </div>
-              <div class="fan__body">
-                <span class="eyebrow fan__meta"
-                  ><span>N° 02</span><span>#CFC3EA</span></span
-                >
-                <span class="fan__title">UI/UX &amp; prototypage</span>
-                <span class="fan__tools"
-                  >Figma — maquettage, wireframing, prototypage ·
-                  WordPress</span
-                >
-              </div>
-            </div>
-            <div
-              class="fan__card"
-              data-fan-card="me"
-              style="--rot: 0; --tile: var(--c-hover)"
-              aria-hidden="true"
-            >
-              <div class="fan__tile fan__tile--photo">
-                <img src="/img/a-propos/lana.webp" alt="" />
-              </div>
-              <div class="fan__body">
-                <span class="eyebrow fan__meta"
-                  ><span>N° 00</span><span>Paris</span></span
-                >
-                <span class="fan__title">Lana Gilbart</span>
-                <span class="fan__tools"
-                  >Developpeuse Web · 2e années aux Gobelins</span
-                >
-              </div>
-            </div>
-            <div
-              class="fan__card"
-              data-fan-card="dev"
-              style="--rot: 13; --tile: var(--c-code-tint)"
-              aria-hidden="true"
-            >
-              <div class="fan__tile">
-                <img src="/img/a-propos/code.webp" alt="" />
-              </div>
-              <div class="fan__body">
-                <span class="eyebrow fan__meta"
-                  ><span>N° 03</span><span>#A6D8D4</span></span
-                >
-                <span class="fan__title">Développement web</span>
-                <span class="fan__tools"
-                  >HTML · CSS · Tailwind · JavaScript · TypeScript · React ·
-                  Node.js · Git</span
-                >
-              </div>
-            </div>
-            <div
-              class="fan__card"
-              data-fan-card="data"
-              style="--rot: 26; --tile: var(--c-data-tint)"
-              aria-hidden="true"
-            >
-              <div class="fan__tile">
-                <img src="/img/a-propos/data.webp" alt="" />
-              </div>
-              <div class="fan__body">
-                <span class="eyebrow fan__meta"
-                  ><span>N° 04</span><span>#B9D69A</span></span
-                >
-                <span class="fan__title">Data &amp; analyse</span>
-                <span class="fan__tools"
-                  >Python · pandas · SQL · PostgreSQL · calcul de KPI</span
-                >
-              </div>
-            </div>
-            <span class="fan__pin" aria-hidden="true"></span>
-            <p class="fan__caption" aria-live="polite" data-fan-caption>
-              Nuance 00 · Lana Gilbart
-            </p>
-          </div>
-        </section>
-
-        <section class="summer" aria-labelledby="s-ete">
-          <div class="summer__inner">
-            <div class="summer__head">
-              <div class="summer__titles">
-                <span class="eyebrow">Parcours</span>
-                <h2 id="s-ete" class="section-title">Ce que j'ai fait</h2>
-                <p>
-                  Trois missions en 2026, une par discipline. Chaque carte
-                  reprend la couleur de son domaine.
-                </p>
-              </div>
               <a
+                class="btn btn--ink btn--dl"
                 href="%BASE_URL%cv/lana-gilbart-cv.pdf"
-                class="btn btn--primary"
                 download
-                >Télécharger le CV<span class="btn__dot" aria-hidden="true"
-                  ><svg width="14" height="14" viewBox="0 0 16 16">
+                >Télécharger le CV<span class="ic"
+                  ><svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    aria-hidden="true"
+                  >
                     <path
-                      d="M8 2v10M4 8l4 4 4-4"
+                      d="M8 2.5v10M3.5 8.5 8 13l4.5-4.5"
                       fill="none"
                       stroke="currentColor"
-                      stroke-width="1.5"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    /></svg></span></a
+              ><a class="btn btn--glass" href="%BASE_URL%contact.html"
+                >Me contacter<span class="ic"
+                  ><svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
                       stroke-linecap="round"
                       stroke-linejoin="round"
                     /></svg></span
               ></a>
             </div>
-
-            <ol
-              class="missions"
-              aria-label="Expériences en 2026, de la plus ancienne à la plus récente"
-            >
-              <li>
-                <article class="mission">
-                  <div class="mission__tile mission__tile--graphisme">
-                    <span class="mission__n">01</span>
-                    <img
-                      class="mission__icon"
-                      src="/img/a-propos/graphisme.webp"
-                      alt=""
-                    />
-                    <span class="tag mission__period"
-                      ><span
-                        class="dot dot--graphisme"
-                        aria-hidden="true"
-                      ></span
-                      >Mai — Août 2026</span
-                    >
-                  </div>
-                  <div class="mission__body">
-                    <span class="eyebrow">Artik</span>
-                    <h3 class="mission__role">Graphiste</h3>
-                    <ul class="mission__list">
-                      <li>2 kakémonos, déclinés selon l'identité visuelle</li>
-                      <li>Un logo refondu, avec ses éléments vectoriels</li>
-                      <li>Une carte de vœux illustrée pour les clients</li>
-                    </ul>
-                    <span class="mission__tools"
-                      >Illustrator · Photoshop · Procreate</span
-                    >
-                    <span class="mission__foot"
-                      ><span class="soon">Étude de cas à venir</span></span
-                    >
-                  </div>
-                </article>
-              </li>
-              <li>
-                <a
-                  class="mission mission--link"
-                  href="%BASE_URL%projets/au-bonheur.html"
+          </div>
+          <div class="portrait rv" style="animation-delay: 0.15s">
+            <div class="portrait__main card">
+              <div class="portrait__img">
+                <img
+                  class="ph-img"
+                  src="/img/a-propos/lana-portrait.webp"
+                  alt="Portrait de Lana Gilbart"
+                />
+              </div>
+            </div>
+            <div class="float glass" style="top: 9%; left: 0">
+              <span class="float__ic" style="background: var(--data-t)"
+                ><i
+                  class="dot"
+                  style="width: 12px; height: 12px; background: var(--live)"
+                ></i></span
+              ><span
+                ><span class="meta">En ce moment</span
+                ><b>En recherche d'alternance</b></span
+              >
+            </div>
+            <div class="float glass" style="top: 44%; right: 0; display: none">
+              <span
+                class="float__ic"
+                style="
+                  background: var(--ui-t);
+                  font-family: var(--serif);
+                  font-style: italic;
+                  font-size: 20px;
+                "
+                >2ᵉ</span
+              ><span
+                ><span class="meta">Gobelins Paris</span><b>Web design</b></span
+              >
+            </div>
+            <div class="float glass" style="bottom: 8%; left: 4%">
+              <span class="float__ic" style="background: var(--gra-t)"
+                ><svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 16 16"
+                  aria-hidden="true"
                 >
-                  <div class="mission__tile mission__tile--code">
-                    <span class="mission__n">02</span>
-                    <img
-                      class="mission__icon"
-                      src="/img/a-propos/code.webp"
-                      alt=""
-                    />
-                    <span class="tag mission__period"
-                      ><span class="dot dot--code" aria-hidden="true"></span
-                      >Juin — Août 2026</span
-                    >
-                  </div>
-                  <div class="mission__body">
-                    <span class="eyebrow">Au Bonheur</span>
-                    <h3 class="mission__role">Développeuse full-stack</h3>
-                    <ul class="mission__list">
-                      <li>Un site de réservation en React et TypeScript</li>
-                      <li>Une API REST de 7 routes sur PostgreSQL</li>
-                      <li>Une authentification JWT à 2 rôles</li>
-                    </ul>
-                    <span class="mission__tools"
-                      >React · Node.js · PostgreSQL · Docker</span
-                    >
-                    <span class="mission__foot"
-                      ><span class="mission__go"
-                        >Voir le projet<span
-                          class="mission__disc"
-                          aria-hidden="true"
-                          ><svg width="14" height="14" viewBox="0 0 16 16">
-                            <path
-                              d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"
-                              fill="none"
-                              stroke="currentColor"
-                              stroke-width="1.5"
-                              stroke-linecap="round"
-                              stroke-linejoin="round"
-                            /></svg></span></span
-                    ></span>
-                  </div>
-                </a>
-              </li>
-              <li>
-                <article class="mission">
-                  <div class="mission__tile mission__tile--data">
-                    <span class="mission__n">03</span>
-                    <img
-                      class="mission__icon"
-                      src="/img/a-propos/data.webp"
-                      alt=""
-                    />
-                    <span class="tag mission__period"
-                      ><span class="dot dot--data" aria-hidden="true"></span
-                      >Août — Sept. 2026</span
-                    >
-                  </div>
-                  <div class="mission__body">
-                    <span class="eyebrow">Bulle</span>
-                    <h3 class="mission__role">Data Analyst / Engineer</h3>
-                    <ul class="mission__list">
-                      <li>
-                        Le tableau « Tes Records » d'une app de concentration
-                      </li>
-                      <li>4 KPI créés de A à Z</li>
-                    </ul>
-                    <span class="mission__tools"
-                      >Python · pandas · SQL · PostgreSQL</span
-                    >
-                    <span class="mission__foot"
-                      ><span class="soon">Étude de cas à venir</span></span
-                    >
-                  </div>
-                </article>
-              </li>
-            </ol>
+                  <circle
+                    cx="8"
+                    cy="8"
+                    r="6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.4"
+                  />
+                  <path
+                    d="M8 4.5V8l2.2 1.6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.4"
+                    stroke-linecap="round"
+                  /></svg></span
+              ><span><span class="meta">Paris</span><b data-clock></b></span>
+            </div>
           </div>
         </section>
 
-        <section class="next-line" aria-label="Suite du parcours">
-          <a
-            href="%BASE_URL%contact.html"
-            class="next-line__link"
-            aria-label="Page suivante : Contact"
-          >
-            <div class="next-line__top">
-              <span class="eyebrow">Page suivante · 04</span>
-              <ol class="next-line__steps" aria-hidden="true">
-                <li><i></i>01<span>&nbsp;Accueil</span></li>
-                <li><i></i>02<span>&nbsp;Projets</span></li>
-                <li class="is-here"><i></i>03<span>&nbsp;À propos</span></li>
-                <li class="is-next"><i></i>04<span>&nbsp;Contact</span></li>
-              </ol>
+        <section class="wrap sec" aria-labelledby="t2">
+          <div class="head">
+            <div class="head__t">
+              <h2 id="t2" class="h2">Mes <em>nuances</em></h2>
             </div>
-            <img
-              class="next-line__thumb"
-              src="/img/textures/data.webp"
-              alt=""
-            />
-            <span class="next-line__title">Contact</span>
-            <span class="next-line__disc" aria-hidden="true"
-              ><svg width="18" height="18" viewBox="0 0 16 16">
-                <path
-                  d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.5"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                /></svg
-            ></span>
-          </a>
+            <p class="body" style="max-width: 380px">
+              Quatre disciplines, chacune avec sa couleur et ses outils.
+            </p>
+          </div>
+          <div class="skills">
+            <article class="skill card lift">
+              <div class="skill__tile" style="background: var(--gra-t)">
+                <span class="pill pill--sm skill__no"
+                  ><i class="dot d-gra"></i>N° 01</span
+                ><img src="/img/a-propos/graphisme.webp" alt="" />
+              </div>
+              <span class="h3" style="padding: 0 8px"
+                >Graphisme & illustration</span
+              >
+              <div class="tools">
+                <span>Photoshop</span><span>Illustrator</span
+                ><span>InDesign</span><span>Procreate</span><span>Blender</span
+                ><span>Canva</span>
+              </div>
+            </article>
+            <article class="skill card lift">
+              <div class="skill__tile" style="background: var(--ui-t)">
+                <span class="pill pill--sm skill__no"
+                  ><i class="dot d-ui"></i>N° 02</span
+                ><img src="/img/a-propos/ui.webp" alt="" />
+              </div>
+              <span class="h3" style="padding: 0 8px">UI/UX & prototypage</span>
+              <div class="tools">
+                <span>Figma</span><span>Maquettage</span><span>Wireframing</span
+                ><span>Prototypage</span><span>WordPress</span>
+              </div>
+            </article>
+            <article class="skill card lift">
+              <div class="skill__tile" style="background: var(--dev-t)">
+                <span class="pill pill--sm skill__no"
+                  ><i class="dot d-dev"></i>N° 03</span
+                ><img src="/img/a-propos/code.webp" alt="" />
+              </div>
+              <span class="h3" style="padding: 0 8px">Développement web</span>
+              <div class="tools">
+                <span>HTML</span><span>CSS</span><span>Tailwind</span
+                ><span>TypeScript</span><span>React</span><span>Node.js</span
+                ><span>Git</span>
+              </div>
+            </article>
+            <article class="skill card lift">
+              <div class="skill__tile" style="background: var(--data-t)">
+                <span class="pill pill--sm skill__no"
+                  ><i class="dot d-data"></i>N° 04</span
+                ><img src="/img/a-propos/data.webp" alt="" />
+              </div>
+              <span class="h3" style="padding: 0 8px">Data & analyse</span>
+              <div class="tools">
+                <span>Python</span><span>pandas</span><span>SQL</span
+                ><span>PostgreSQL</span><span>KPI</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="wrap sec" aria-labelledby="t3">
+          <div class="head">
+            <div class="head__t">
+              <h2 id="t3" class="h2">Mes <em>expériences</em></h2>
+            </div>
+          </div>
+          <div class="xp">
+            <article class="job card">
+              <div class="job__when">
+                <span class="meta">Mai — Août 2026</span
+                ><span class="h3">Artik</span>
+              </div>
+              <div class="job__what">
+                <span class="h3" style="font-size: 19px">Graphiste</span>
+                <ul>
+                  <li>2 kakémonos, déclinés selon l'identité visuelle</li>
+                  <li>Un logo refondu, avec ses éléments vectoriels</li>
+                  <li>Une carte de vœux illustrée pour les clients</li>
+                </ul>
+              </div>
+              <div class="job__side">
+                <span class="mono">Illustrator · Photoshop · Procreate</span
+                ><span class="meta">Étude de cas à venir</span>
+              </div>
+            </article>
+            <article class="job card">
+              <div class="job__when">
+                <span class="meta">Août — Sept. 2026</span
+                ><span class="h3">Bulle</span>
+              </div>
+              <div class="job__what">
+                <span class="h3" style="font-size: 19px"
+                  >Data Analyst / Engineer</span
+                >
+                <ul>
+                  <li>Le tableau « Tes Records » d'une app de concentration</li>
+                  <li>4 KPI créés de A à Z</li>
+                </ul>
+              </div>
+              <div class="job__side">
+                <span class="mono">Python · pandas · SQL</span
+                ><span class="meta">Étude de cas à venir</span>
+              </div>
+            </article>
+          </div>
         </section>
       </main>
+      <section class="wrap sec" aria-label="Suite du parcours">
+        <a class="next card lift" href="%BASE_URL%contact.html">
+          <img
+            class="next__thumb"
+            src="/img/a-propos/data.webp"
+            alt=""
+            style="object-position: 50% 50%"
+          />
+          <span class="next__t"
+            ><span class="meta">Page suivante · 04</span><b>Contact</b></span
+          >
+          <span class="iconbtn" aria-hidden="true"
+            ><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg
+          ></span>
+        </a>
+      </section>
 
       <div data-footer></div>
     </div>

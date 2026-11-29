@@ -9,9 +9,11 @@ import '@fontsource/dm-mono/500.css'
 
 import './styles/main.scss'
 
-import { renderHeader, initStickyHeader } from './components/header'
-import { renderFooter } from './components/footer'
+import { renderHeader } from './components/header'
+import { renderFooter, startClocks } from './components/footer'
+import { renderBackground } from './components/background'
 
+if (document.body.classList.contains('v2')) renderBackground()
 renderHeader()
-initStickyHeader()
 renderFooter()
+startClocks()

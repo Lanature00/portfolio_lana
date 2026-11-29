@@ -1,4 +1,5 @@
 import { url, currentPath } from '../utils/url'
+import { ARROW, DOCK_ICONS } from './icons'
 
 type NavLink = {
   label: string
@@ -18,6 +19,8 @@ function currentHref(): string {
   return path
 }
 
+const dockKeys = ['accueil', 'projets', 'apropos', 'contact']
+
 export function renderHeader(): void {
   const target = document.querySelector<HTMLElement>('[data-header]')
   if (!target) return
@@ -25,28 +28,31 @@ export function renderHeader(): void {
   const active = currentHref()
 
   const items = links
-    .map((link, i) => {
-      const num = String(i + 1).padStart(2, '0')
+    .map((link) => {
       const current = link.href === active ? ' aria-current="page"' : ''
-      return `<a href="${url(link.href)}"${current}><span class="num" aria-hidden="true">${num}</span>${link.label}</a>`
+      return `<a href="${url(link.href)}"${current}>${link.label}</a>`
+    })
+    .join('')
+
+  const dock = links
+    .map((link, i) => {
+      const current = link.href === active ? ' aria-current="page"' : ''
+      return `<a href="${url(link.href)}"${current}>${DOCK_ICONS[dockKeys[i]]}${link.label}</a>`
     })
     .join('')
 
   target.outerHTML = `
-    <header class="site-header">
-      <nav class="main-nav" aria-label="Navigation principale">${items}</nav>
-    </header>
+    <div class="nav-bar wrap">
+      <nav class="nav glass" aria-label="Navigation principale">
+        <a class="brand" href="${url('/')}" aria-label="Accueil — Lana Gilbart"><span class="avatar" aria-hidden="true">L</span><span class="wordmark">Lana Gilbart</span></a>
+        <div class="links">${items}</div>
+        <a class="btn btn--ink btn--sm" href="${url('/contact.html')}">Me contacter<span class="ic">${ARROW}</span></a>
+      </nav>
+    </div>
   `
-}
 
-export function initStickyHeader(): void {
-  const header = document.querySelector<HTMLElement>('.site-header')
-  if (!header) return
-
-  const update = (): void => {
-    header.dataset.scrolled = String(window.scrollY > 24)
-  }
-
-  window.addEventListener('scroll', update, { passive: true })
-  update()
+  document.querySelector('.page')?.insertAdjacentHTML(
+    'beforeend',
+    `<div class="dock-row"><nav class="dock glass" aria-label="Navigation mobile">${dock}</nav></div>`,
+  )
 }

@@ -88,7 +88,8 @@ export const projets: Projet[] = [
     description: 'Un modèle de vision par ordinateur qui repère les ampoules sur des plans électriques, servi par une API et une interface.',
     tools: 'Python · FastAPI · RF-DETR · TypeScript',
     href: '/projets/detection-ampoules.html',
-    image: '/img/projets/detection-ampoules/detection-interface.webp',
+    image: '/img/projets/detection-ampoules/interface.webp',
+    imagePosition: '70% 50%',
   },
   {
     title: "Formes d'Amis",
@@ -128,8 +129,9 @@ export const projets: Projet[] = [
     label: 'Graphisme · Scénographie',
     year: '2024',
     description: "L'affiche et la scénographie d'une exposition photographique sur une ligne de bus de Fresnes.",
+    tools: 'Sérigraphie · Scénographie',
     href: '/projets/une-ligne-et-des-ames.html',
-    image: '/img/textures/graphisme.webp',
-    imagePosition: '30% 40%',
+    image: '/img/projets/une-ligne-et-des-ames/vitrine.webp',
+    imagePosition: '35% 50%',
   },
 ]

@@ -202,7 +202,8 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: radial-gradient(
+  background:
+    radial-gradient(
       60% 80% at 100% 0%,
       rgba(239, 191, 208, 0.45),
       transparent 60%
@@ -495,7 +496,7 @@
     gap: 18px;
   }
   .hG__t > .pill:first-child {
-    margin-top: 16px;
+    margin-top: 24px;
   }
   .hG__t .lead:empty {
     display: none;

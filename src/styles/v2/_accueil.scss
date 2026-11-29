@@ -485,3 +485,113 @@
 .badge__dots i:nth-child(4) {
   display: none;
 }
+
+@media (max-width: 900px) {
+  .hG .h1 {
+    font-size: 46px !important;
+    line-height: 1 !important;
+  }
+  .hG__t {
+    gap: 18px;
+  }
+  .hG__t .lead:empty {
+    display: none;
+  }
+  .hG__t .body {
+    font-size: 15.5px;
+  }
+  .hG__t > div:last-child {
+    width: 100%;
+  }
+  .hG__t > div:last-child .btn {
+    flex: 1 1 100%;
+    justify-content: space-between;
+  }
+  .lan {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    height: auto;
+    margin-top: 4px;
+  }
+  .lan__strap,
+  .cuirx {
+    display: none;
+  }
+  .lan .swing {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    animation: none;
+  }
+  .badge {
+    height: 178px;
+  }
+  .badge__f:not(.badge__b) {
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    align-content: center;
+    align-items: center;
+    justify-items: start;
+    column-gap: 18px;
+    row-gap: 6px;
+    padding: 18px 18px 18px 20px;
+    border-radius: 26px;
+  }
+  .badge__f > .badge__slot,
+  .badge__f > .mono,
+  .badge__f > .badge__code {
+    display: none;
+  }
+  .badge__ph {
+    width: 96px;
+    height: 96px;
+    grid-row: 1 / 4;
+    grid-column: 1;
+  }
+  .badge__f > .badge__name,
+  .badge__f > .em,
+  .badge__f > .badge__dots {
+    grid-column: 2;
+  }
+  .badge__f > .badge__name {
+    font-size: 22px;
+  }
+  .badge__f > .em {
+    font-size: 19px !important;
+  }
+  .badge__b {
+    gap: 8px;
+    padding: 14px;
+    border-radius: 26px;
+  }
+  .badge__b > .badge__slot {
+    display: none;
+  }
+  .badge__b > .h3 {
+    font-size: 15px !important;
+  }
+  .badge__b dl {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  .badge__b dl div {
+    padding: 7px 10px;
+    border-radius: 12px;
+  }
+  .badge__b dt {
+    font-size: 11px;
+  }
+  .badge__b dd {
+    font-size: 13.5px;
+  }
+  .hint {
+    position: static;
+    transform: none;
+    align-self: center;
+    margin-top: 12px;
+  }
+}

@@ -494,6 +494,9 @@
   .hG__t {
     gap: 18px;
   }
+  .hG__t > .pill:first-child {
+    margin-top: 16px;
+  }
   .hG__t .lead:empty {
     display: none;
   }

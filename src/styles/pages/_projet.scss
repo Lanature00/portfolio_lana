@@ -1,15 +1,18 @@
 [data-discipline="code"] {
   --accent: var(--dev);
+  --accent-ink: #2f8079;
   --tint: var(--dev-t);
 }
 
 [data-discipline="data"] {
   --accent: var(--data);
+  --accent-ink: #4f7d2e;
   --tint: var(--data-t);
 }
 
 [data-discipline="graphisme"] {
   --accent: var(--gra);
+  --accent-ink: #b8577e;
   --tint: var(--gra-t);
 }
 
@@ -79,8 +82,6 @@
     }
 
     .lead {
-      grid-column: 8 / span 5;
-      padding-top: 14px;
       font-size: 17.5px;
     }
 
@@ -89,6 +90,14 @@
       font-size: 1.1em;
       color: var(--ink);
     }
+  }
+
+  &__intro {
+    grid-column: 8 / span 5;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 14px;
   }
 
   &__sub {
@@ -100,7 +109,7 @@
     font-weight: 400;
     line-height: 1.1;
     letter-spacing: -0.01em;
-    color: var(--seve);
+    color: var(--accent-ink);
   }
 }
 
@@ -609,6 +618,7 @@
   gap: 14px;
 
   &__item {
+    min-width: 0;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -622,8 +632,13 @@
   }
 
   &__soon {
+    height: auto;
+    min-height: 30px;
+    padding-block: 6px;
     background: var(--tint);
     box-shadow: none;
+    line-height: 1.4;
+    white-space: normal;
   }
 
   &__links {
@@ -663,7 +678,7 @@
       font-family: var(--serif);
       font-style: italic;
       font-weight: 400;
-      color: var(--seve);
+      color: var(--accent-ink);
     }
   }
 
@@ -733,14 +748,14 @@
 
 @media (max-width: 860px) {
   .hero__grid .h1,
-  .hero__grid .lead,
+  .hero__intro,
   .cs__title,
   .cs__text,
   .cs__media {
     grid-column: 1 / -1;
   }
 
-  .hero__grid .lead {
+  .hero__intro {
     padding-top: 0;
   }
 

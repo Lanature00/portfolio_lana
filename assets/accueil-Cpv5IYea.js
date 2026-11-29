@@ -1,1 +1,0 @@
-import"./main-CzqJU2x7.js";var e=document.querySelector(`[data-badge]`),t=e?.querySelector(`.badge`),n=document.querySelector(`[data-hint]`);e&&t&&e.addEventListener(`click`,()=>{let r=t.dataset.f!==`true`;t.dataset.f=String(r),e.setAttribute(`aria-pressed`,String(r)),n&&(n.textContent=r?`Cliquez pour revenir`:`Cliquez sur le badge pour le retourner`)});

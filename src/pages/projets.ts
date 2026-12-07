@@ -111,7 +111,7 @@ function renderGrid(): void {
   const soonBox = el('[data-soon]')
   soonBox.hidden = shownSoon.length === 0
   soonBox.innerHTML = shownSoon.length
-    ? `<div class="head" style="margin-bottom:12px"><div class="head__t"><h2 class="h3" style="font-size:28px">En <em>préparation</em></h2><p class="body">Des projets réels, dont l'étude de cas arrive bientôt.</p></div></div>${shownSoon.map(soonRow).join('')}`
+    ? `<div class="head" style="margin-bottom:12px"><div class="head__t"><h2 class="h3" style="font-size:28px">En préparation</h2><p class="body">Des projets réels, dont l'étude de cas arrive bientôt.</p></div></div>${shownSoon.map(soonRow).join('')}`
     : ''
 
   const total = shownCases.length + shownSoon.length

@@ -11,6 +11,11 @@
   align-items: flex-start;
   gap: 24px;
 }
+@media (min-width: 861px) {
+  .skills__intro {
+    margin-right: 16px;
+  }
+}
 .portrait {
   position: relative;
   height: clamp(520px, 44vw, 640px);
@@ -60,18 +65,20 @@
 }
 .skills {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 14px;
+  grid-template-columns: 1fr;
+  gap: 10px;
 }
 .skill {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  padding: 12px 12px 20px;
+  display: grid;
+  grid-template-columns: 52px minmax(220px, 0.8fr) minmax(0, 1.8fr);
+  align-items: center;
+  gap: 12px 18px;
+  padding: 12px 16px;
 }
 .skill__tile {
-  position: relative;
-  height: 170px;
+  grid-row: 1;
+  width: 52px;
+  height: 52px;
   border-radius: var(--r-m);
   overflow: hidden;
   display: flex;
@@ -79,26 +86,33 @@
   justify-content: center;
 }
 .skill__tile img {
-  width: 44%;
+  width: 58%;
   transition: transform 1s var(--ease);
 }
 .skill:hover .skill__tile img {
   transform: rotate(-10deg) scale(1.06);
 }
-.skill__no {
-  position: absolute;
-  top: 12px;
-  left: 14px;
+.skill__title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  font-size: 19px;
 }
 .tools {
   display: flex;
-  flex-wrap: wrap;
+  min-width: 0;
+  flex-wrap: nowrap;
   gap: 6px;
-  padding: 0 8px;
+  overflow-x: auto;
+  padding: 2px 0;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
 }
 .tools span {
   display: inline-flex;
   align-items: center;
+  flex: none;
   height: 28px;
   padding: 0 11px;
   border-radius: 999px;
@@ -106,6 +120,7 @@
   border: 1px solid var(--line);
   font-size: 12.5px;
   color: var(--ink-2);
+  white-space: nowrap;
 }
 .xp {
   display: flex;
@@ -163,6 +178,17 @@
   gap: 16px;
   text-align: right;
 }
+.job__tools {
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+  white-space: nowrap;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
 .job:hover .iconbtn {
   background: var(--ink);
   color: #fbf9f3;
@@ -180,9 +206,6 @@
   .portrait {
     height: 460px;
   }
-  .skills {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
   .job {
     grid-template-columns: 1fr;
     gap: 14px;
@@ -191,5 +214,27 @@
     flex-direction: row;
     align-items: center;
     text-align: left;
+  }
+}
+@media (max-width: 600px) {
+  .job__side {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .skill {
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 8px 12px;
+    padding: 12px;
+  }
+  .skill__tile {
+    grid-row: 1 / span 2;
+    width: 42px;
+    height: 42px;
+  }
+  .skill__title {
+    font-size: 17px;
+  }
+  .tools {
+    grid-column: 2;
   }
 }

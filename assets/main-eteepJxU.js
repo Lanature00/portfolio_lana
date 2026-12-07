@@ -11,7 +11,7 @@
       <div class="foot__card card">
         <div class="foot__top">
           <div style="display:flex;flex-direction:column;align-items:flex-start;gap:12px">
-            <span class="h2">Merci pour <em>la visite</em>.</span>
+            <span class="h2">Merci pour la visite.</span>
             <span class="body">Une question, une alternance, un projet ? <a href="mailto:lanagilbart@gmail.com" style="color:var(--ink)">lanagilbart@gmail.com</a></span>
           </div>
           <a class="iconbtn" href="#top" aria-label="Revenir en haut">${r}</a>
